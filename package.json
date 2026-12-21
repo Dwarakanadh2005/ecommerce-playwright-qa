@@ -1,0 +1,21 @@
+{
+  "name": "ecommerce-playwright-qa",
+  "version": "1.1.0",
+  "private": true,
+  "description": "E-commerce end-to-end QA automation framework using Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed --workers=1",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium --workers=1",
+    "test:smoke": "playwright test tests/login.spec.ts tests/cart.spec.ts --workers=1",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
